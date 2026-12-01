@@ -1,0 +1,6 @@
+*.o
+*.d
+taller_mecanico
+backup_*/
+pruebas/trabajo/
+pruebas/trabajo3/
