@@ -1,0 +1,176 @@
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 6
+
++--------------------------------------------+
+|               MANTENIMIENTO                |
++--------------------------------------------+
+|   1. Verificar integridad                  |
+|   2. Crear respaldo (backup)               |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- VERIFICACION DE INTEGRIDAD ---
+
++--------------------------------------------+
+|     REPORTE DE INTEGRIDAD DEL SISTEMA      |
++--------------------------------------------+
+| Vehiculos verificados : 8                  |
+| Mecanicos verificados : 4                  |
+| Repuestos verificados : 12                 |
+| Ordenes verificadas   : 10                 |
+|                                            |
+| Problemas encontrados : 0                  |
+| Estado: SISTEMA INTEGRO                    |
++--------------------------------------------+
+
++--------------------------------------------+
+|               MANTENIMIENTO                |
++--------------------------------------------+
+|   1. Verificar integridad                  |
+|   2. Crear respaldo (backup)               |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 2
+
+--- RESPALDO (BACKUP) ---
+Respaldo creado correctamente en la carpeta: backup_2026-11-30_19-41-29
+
++--------------------------------------------+
+|               MANTENIMIENTO                |
++--------------------------------------------+
+|   1. Verificar integridad                  |
+|   2. Crear respaldo (backup)               |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 1
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- REGISTRAR VEHICULO (escriba CANCELAR para cancelar) ---
+Placa (6 o 7 caracteres alfanumericos): ZZ999AA
+Marca: Renault
+Modelo: Logan
+Ano (1950-2027): 2019
+Kilometraje: 5000
+Nombre del propietario: Rosa Medina
+Cedula del propietario (ej: V-12345678): V-19887766
+Telefono del propietario: 0414-2223344
+Guardar este vehiculo? (S/N): S
+Vehiculo registrado: ZZ999AA - Renault Logan (ID 9).
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 4
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- ABRIR ORDEN (escriba CANCELAR para cancelar) ---
+ID del vehiculo: 9
+Vehiculo: ZZ999AA - Renault Logan (5000 km), propietario Rosa Medina
+ID del mecanico: 1
+Mecanico: Jose Perez (FRENOS)
+Kilometraje de ingreso: 5000
+Descripcion de la falla: Cambio de aceite
+Abrir la orden? (S/N): S
+Orden #11 abierta para el vehiculo ZZ999AA con el mecanico Jose Perez.
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 0
+Seguro que desea salir? (S/N): S
+Hasta pronto. Los datos quedaron guardados en la carpeta datos/.

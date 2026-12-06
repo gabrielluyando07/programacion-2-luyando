@@ -1,0 +1,420 @@
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 2
+
++--------------------------------------------+
+|            GESTION DE MECANICOS            |
++--------------------------------------------+
+|   1. Registrar mecanico                    |
+|   2. Buscar mecanico por ID                |
+|   3. Listar mecanicos                      |
+|   4. Dar de baja mecanico                  |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 4
+
+--- DAR DE BAJA MECANICO ---
+ID del mecanico: 4
+  Mecanico      : Carlos Rojas
+  Cedula        : V-18777888
+  Especialidad  : ELECTRICIDAD
+  Fecha ingreso : 2021-01-15
+Dar de baja a este mecanico? (S/N): S
+ERROR: El mecanico 'Carlos Rojas' tiene 2 ordenes ABIERTAS y no puede darse de baja.
+
++--------------------------------------------+
+|            GESTION DE MECANICOS            |
++--------------------------------------------+
+|   1. Registrar mecanico                    |
+|   2. Buscar mecanico por ID                |
+|   3. Listar mecanicos                      |
+|   4. Dar de baja mecanico                  |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 4
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 4
+
+--- CERRAR ORDEN (escriba CANCELAR para cancelar) ---
+ID de la orden: 8
+
++----------------------------------------------------------------------+
+|                         ORDEN DE SERVICIO #8                         |
++----------------------------------------------------------------------+
+| Estado    : ABIERTA                                                  |
+| Apertura  : 2026-11-18                                               |
+| Vehiculo  : XY987ZW - Chevrolet Aveo 2009 (130000 km)                |
+| Dueno     : Maria Gonzalez                                           |
+| Mecanico  : Carlos Rojas (ELECTRICIDAD)                              |
+| Falla     : Luz de motor encendida                                   |
++----------------------------------------------------------------------+
++-----------+------------------------------+------+-----------+------------+
+| Codigo    | Repuesto                     | Cant | P.Unit    | Total      |
++-----------+------------------------------+------+-----------+------------+
+| FRN-020   | Disco de freno               |    2 |     55.00 |     110.00 |
+| FRN-001   | Pastillas delanteras         |    2 |     25.00 |      50.00 |
+| MOT-100   | Filtro de aceite             |    1 |      8.75 |       8.75 |
+| MOT-101   | Aceite 10W40 (litro)         |    3 |      6.40 |      19.20 |
++-----------+------------------------------+------+-----------+------------+
++----------------------------------------------------------------------+
+|                                       Repuestos:       187.95        |
+|                                    Mano de obra:         0.00        |
+|                                           TOTAL:       187.95        |
++----------------------------------------------------------------------+
+Monto de mano de obra: 20
+Cerrar la orden? (S/N): S
+Orden #8 cerrada.
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 4
+
+--- CERRAR ORDEN (escriba CANCELAR para cancelar) ---
+ID de la orden: 9
+
++----------------------------------------------------------------------+
+|                         ORDEN DE SERVICIO #9                         |
++----------------------------------------------------------------------+
+| Estado    : ABIERTA                                                  |
+| Apertura  : 2026-11-18                                               |
+| Vehiculo  : CD147EF - Mazda 3 2020 (75000 km)                        |
+| Dueno     : Jose Silva                                               |
+| Mecanico  : Carlos Rojas (ELECTRICIDAD)                              |
+| Falla     : Golpeteo en la suspension                                |
++----------------------------------------------------------------------+
++-----------+------------------------------+------+-----------+------------+
+| Codigo    | Repuesto                     | Cant | P.Unit    | Total      |
++-----------+------------------------------+------+-----------+------------+
+| SUS-200   | Amortiguador delantero       |    1 |     45.00 |      45.00 |
+| SUS-210   | Rotula de direccion          |    1 |     22.30 |      22.30 |
++-----------+------------------------------+------+-----------+------------+
++----------------------------------------------------------------------+
+|                                       Repuestos:        67.30        |
+|                                    Mano de obra:         0.00        |
+|                                           TOTAL:        67.30        |
++----------------------------------------------------------------------+
+Monto de mano de obra: 15
+Cerrar la orden? (S/N): S
+Orden #9 cerrada.
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 2
+
++--------------------------------------------+
+|            GESTION DE MECANICOS            |
++--------------------------------------------+
+|   1. Registrar mecanico                    |
+|   2. Buscar mecanico por ID                |
+|   3. Listar mecanicos                      |
+|   4. Dar de baja mecanico                  |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 4
+
+--- DAR DE BAJA MECANICO ---
+ID del mecanico: 4
+  Mecanico      : Carlos Rojas
+  Cedula        : V-18777888
+  Especialidad  : ELECTRICIDAD
+  Fecha ingreso : 2021-01-15
+Dar de baja a este mecanico? (S/N): S
+Mecanico Carlos Rojas dado de baja (sus ordenes anteriores conservan su nombre).
+
++--------------------------------------------+
+|            GESTION DE MECANICOS            |
++--------------------------------------------+
+|   1. Registrar mecanico                    |
+|   2. Buscar mecanico por ID                |
+|   3. Listar mecanicos                      |
+|   4. Dar de baja mecanico                  |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 4
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 7
+
+Listar: 1. Todas   2. Por estado   3. Historial de un vehiculo
+Opcion: 2
+Estados: 1=ABIERTA  2=CERRADA  3=ANULADA
+Estado (1-3): 2
+
++--------+----------+------------+----------------------------+--------------------------+------------+
+| Orden  | Estado   | Apertura   | Vehiculo                   | Mecanico                 | Total      |
++--------+----------+------------+----------------------------+--------------------------+------------+
+|     #1 | CERRADA  | 2026-11-18 | AB123CD - Toyota Corolla   | Jose Perez               |     136.85 |
+|     #2 | CERRADA  | 2026-11-18 | XY987ZW - Chevrolet Aveo   | Jose Perez               |      66.90 |
+|     #3 | CERRADA  | 2026-11-18 | JK456LM - Ford Fiesta      | Ana Villalobos           |     166.85 |
+|     #4 | CERRADA  | 2026-11-18 | MN789PQ - Honda Civic      | Luis Fuenmayor (BAJA)    |     204.60 |
+|     #5 | CERRADA  | 2026-11-18 | AB123CD - Toyota Corolla   | Ana Villalobos           |      23.75 |
+|     #8 | CERRADA  | 2026-11-18 | XY987ZW - Chevrolet Aveo   | Carlos Rojas (BAJA)      |     207.95 |
+|     #9 | CERRADA  | 2026-11-18 | CD147EF - Mazda 3          | Carlos Rojas (BAJA)      |      82.30 |
++--------+----------+------------+----------------------------+--------------------------+------------+
+Total de ordenes: 7
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 6
+
+--- DETALLE DE ORDEN ---
+ID de la orden: 8
+
++----------------------------------------------------------------------+
+|                         ORDEN DE SERVICIO #8                         |
++----------------------------------------------------------------------+
+| Estado    : CERRADA                                                  |
+| Apertura  : 2026-11-18                                               |
+| Cierre    : 2026-11-18                                               |
+| Vehiculo  : XY987ZW - Chevrolet Aveo 2009 (130000 km)                |
+| Dueno     : Maria Gonzalez                                           |
+| Mecanico  : Carlos Rojas (ELECTRICIDAD) - DADO DE BAJA               |
+| Falla     : Luz de motor encendida                                   |
++----------------------------------------------------------------------+
++-----------+------------------------------+------+-----------+------------+
+| Codigo    | Repuesto                     | Cant | P.Unit    | Total      |
++-----------+------------------------------+------+-----------+------------+
+| FRN-020   | Disco de freno               |    2 |     55.00 |     110.00 |
+| FRN-001   | Pastillas delanteras         |    2 |     25.00 |      50.00 |
+| MOT-100   | Filtro de aceite             |    1 |      8.75 |       8.75 |
+| MOT-101   | Aceite 10W40 (litro)         |    3 |      6.40 |      19.20 |
++-----------+------------------------------+------+-----------+------------+
++----------------------------------------------------------------------+
+|                                       Repuestos:       187.95        |
+|                                    Mano de obra:        20.00        |
+|                                           TOTAL:       207.95        |
++----------------------------------------------------------------------+
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 4
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- ABRIR ORDEN (escriba CANCELAR para cancelar) ---
+ID del vehiculo: 3
+Vehiculo: JK456LM - Ford Fiesta (90000 km), propietario Pedro Ramirez
+ID del mecanico: 4
+Mecanico: Carlos Rojas (ELECTRICIDAD) - DADO DE BAJA
+Kilometraje de ingreso: 91000
+Descripcion de la falla: Revision de luces
+Abrir la orden? (S/N): S
+ERROR: El mecanico 'Carlos Rojas' (ID 4) esta dado de baja.
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 2
+
++--------------------------------------------+
+|            GESTION DE MECANICOS            |
++--------------------------------------------+
+|   1. Registrar mecanico                    |
+|   2. Buscar mecanico por ID                |
+|   3. Listar mecanicos                      |
+|   4. Dar de baja mecanico                  |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 3
+
++------+--------------------------+--------------+---------------+------------+----------+----------+
+| ID   | Nombre                   | Cedula       | Especialidad  | Ingreso    | Abiertas | Estado   |
++------+--------------------------+--------------+---------------+------------+----------+----------+
+|    1 | Jose Perez               | V-14111222   | FRENOS        | 2019-02-11 |        0 | Activo   |
+|    2 | Ana Villalobos           | V-16333444   | MOTOR         | 2020-06-01 |        1 | Activo   |
+|    3 | Luis Fuenmayor           | V-12555666   | SUSPENSION    | 2018-09-20 |        0 | BAJA     |
+|    4 | Carlos Rojas             | V-18777888   | ELECTRICIDAD  | 2021-01-15 |        0 | BAJA     |
++------+--------------------------+--------------+---------------+------------+----------+----------+
+Total de mecanicos: 4
+
++--------------------------------------------+
+|            GESTION DE MECANICOS            |
++--------------------------------------------+
+|   1. Registrar mecanico                    |
+|   2. Buscar mecanico por ID                |
+|   3. Listar mecanicos                      |
+|   4. Dar de baja mecanico                  |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 0
+Seguro que desea salir? (S/N): S
+Hasta pronto. Los datos quedaron guardados en la carpeta datos/.

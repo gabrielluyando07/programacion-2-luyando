@@ -1,0 +1,202 @@
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 5
+
++--------------------------------------------+
+|                  REPORTES                  |
++--------------------------------------------+
+|   1. Historial de vehiculo                 |
+|   2. Repuestos mas utilizados              |
+|   3. Facturacion por mecanico              |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- REPORTE 1: HISTORIAL DE VEHICULO ---
+Placa: AB123CD
+
+HISTORIAL DEL VEHICULO
+  Vehiculo    : AB123CD - Toyota Corolla 2015
+  Kilometraje : 46500 km
+  Propietario : Maria Gonzalez (V-12345678)
+  Telefono    : 0414-1234567
+
++--------+------------+--------------------------+----------+------------+
+| Orden  | Fecha      | Mecanico                 | Estado   | Total      |
++--------+------------+--------------------------+----------+------------+
+|     #1 | 2026-11-18 | Jose Perez               | CERRADA  |     136.85 |
+|     #5 | 2026-11-18 | Ana Villalobos           | CERRADA  |      23.75 |
++--------+------------+--------------------------+----------+------------+
+Total facturado en ordenes CERRADAS: 160.6
+
++--------------------------------------------+
+|                  REPORTES                  |
++--------------------------------------------+
+|   1. Historial de vehiculo                 |
+|   2. Repuestos mas utilizados              |
+|   3. Facturacion por mecanico              |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- REPORTE 1: HISTORIAL DE VEHICULO ---
+Placa: XY987ZW
+
+HISTORIAL DEL VEHICULO
+  Vehiculo    : XY987ZW - Chevrolet Aveo 2009
+  Kilometraje : 130000 km
+  Propietario : Maria Gonzalez (V-12345678)
+  Telefono    : 0414-1234567
+
++--------+------------+--------------------------+----------+------------+
+| Orden  | Fecha      | Mecanico                 | Estado   | Total      |
++--------+------------+--------------------------+----------+------------+
+|     #2 | 2026-11-18 | Jose Perez               | CERRADA  |      66.90 |
+|     #8 | 2026-11-18 | Carlos Rojas             | ABIERTA  |     187.95 |
++--------+------------+--------------------------+----------+------------+
+Total facturado en ordenes CERRADAS: 66.9
+
++--------------------------------------------+
+|                  REPORTES                  |
++--------------------------------------------+
+|   1. Historial de vehiculo                 |
+|   2. Repuestos mas utilizados              |
+|   3. Facturacion por mecanico              |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 2
+
+--- REPORTE 2: REPUESTOS MAS UTILIZADOS (ordenes CERRADAS) ---
+
++-----+------------+--------------------------------+-----------+
+| #   | Codigo     | Repuesto                       | Unidades  |
++-----+------------+--------------------------------+-----------+
+|   1 | MOT-101    | Aceite 10W40 (litro)           |         8 |
+|   2 | SUS-210    | Rotula de direccion            |         4 |
+|   3 | MOT-100    | Filtro de aceite               |         3 |
+|   4 | FRN-001    | Pastillas delanteras           |         2 |
+|   5 | SUS-200    | Amortiguador delantero         |         2 |
+|   6 | GEN-310    | Filtro de aire                 |         2 |
+|   7 | FRN-014    | Liquido de frenos DOT4         |         1 |
+|   8 | MOT-120    | Bujias (juego)                 |         1 |
+|   9 | GEN-300    | Correa de distribucion         |         1 |
++-----+------------+--------------------------------+-----------+
+
++--------------------------------------------+
+|                  REPORTES                  |
++--------------------------------------------+
+|   1. Historial de vehiculo                 |
+|   2. Repuestos mas utilizados              |
+|   3. Facturacion por mecanico              |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 3
+
+--- REPORTE 3: FACTURACION POR MECANICO (ordenes CERRADAS) ---
+
++------------------------------+---------+------------+------------+
+| Mecanico                     | Ordenes | M. obra    | Repuestos  |
++------------------------------+---------+------------+------------+
+| Jose Perez                   |       2 |      65.00 |     138.75 |
+| Ana Villalobos               |       2 |      75.00 |     115.60 |
+| Luis Fuenmayor (BAJA)        |       1 |      70.00 |     134.60 |
+| Carlos Rojas                 |       0 |       0.00 |       0.00 |
++------------------------------+---------+------------+------------+
+
++--------------------------------------------+
+|                  REPORTES                  |
++--------------------------------------------+
+|   1. Historial de vehiculo                 |
+|   2. Repuestos mas utilizados              |
+|   3. Facturacion por mecanico              |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 4
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 7
+
+Listar: 1. Todas   2. Por estado   3. Historial de un vehiculo
+Opcion: 1
+
++--------+----------+------------+----------------------------+--------------------------+------------+
+| Orden  | Estado   | Apertura   | Vehiculo                   | Mecanico                 | Total      |
++--------+----------+------------+----------------------------+--------------------------+------------+
+|     #1 | CERRADA  | 2026-11-18 | AB123CD - Toyota Corolla   | Jose Perez               |     136.85 |
+|     #2 | CERRADA  | 2026-11-18 | XY987ZW - Chevrolet Aveo   | Jose Perez               |      66.90 |
+|     #3 | CERRADA  | 2026-11-18 | JK456LM - Ford Fiesta      | Ana Villalobos           |     166.85 |
+|     #4 | CERRADA  | 2026-11-18 | MN789PQ - Honda Civic      | Luis Fuenmayor (BAJA)    |     204.60 |
+|     #5 | CERRADA  | 2026-11-18 | AB123CD - Toyota Corolla   | Ana Villalobos           |      23.75 |
+|     #6 | ANULADA  | 2026-11-18 | RT321UV - Hyundai Accent   | Carlos Rojas             |     253.00 |
+|     #7 | ANULADA  | 2026-11-18 | GH654IJ - Kia Rio          | Ana Villalobos           |      62.50 |
+|     #8 | ABIERTA  | 2026-11-18 | XY987ZW - Chevrolet Aveo   | Carlos Rojas             |     187.95 |
+|     #9 | ABIERTA  | 2026-11-18 | CD147EF - Mazda 3          | Carlos Rojas             |      67.30 |
+|    #10 | ABIERTA  | 2026-11-18 | PL258QR - Nissan Sentra    | Ana Villalobos           |       9.90 |
++--------+----------+------------+----------------------------+--------------------------+------------+
+Total de ordenes: 10
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 0
+Seguro que desea salir? (S/N): S
+Hasta pronto. Los datos quedaron guardados en la carpeta datos/.

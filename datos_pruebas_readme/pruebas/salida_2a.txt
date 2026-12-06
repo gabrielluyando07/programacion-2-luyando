@@ -1,0 +1,277 @@
+=== PRIMER ARRANQUE: registre los datos del taller ===
+Nombre del taller: Autoservicio El Lago
+RIF: J-30123456-7
+Direccion: Av. 5 de Julio, Maracaibo
+Telefono: 0261-7654321
+Taller registrado: Autoservicio El Lago
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 1
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- REGISTRAR VEHICULO (escriba CANCELAR para cancelar) ---
+Placa (6 o 7 caracteres alfanumericos): AB123CD
+Marca: Toyota
+Modelo: Corolla
+Ano (1950-2027): 2015
+Kilometraje: 45000
+Nombre del propietario: Maria Gonzalez
+Cedula del propietario (ej: V-12345678): V-11223344
+Telefono del propietario: 0414-0000000
+Guardar este vehiculo? (S/N): S
+Vehiculo registrado: AB123CD - Toyota Corolla (ID 1).
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- REGISTRAR VEHICULO (escriba CANCELAR para cancelar) ---
+Placa (6 o 7 caracteres alfanumericos): XY987ZW
+Marca: Chevrolet
+Modelo: Aveo
+Ano (1950-2027): 2009
+Kilometraje: 128300
+Nombre del propietario: Maria Gonzalez
+Cedula del propietario (ej: V-12345678): V-11223344
+Telefono del propietario: 0414-0000000
+Guardar este vehiculo? (S/N): S
+Vehiculo registrado: XY987ZW - Chevrolet Aveo (ID 2).
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- REGISTRAR VEHICULO (escriba CANCELAR para cancelar) ---
+Placa (6 o 7 caracteres alfanumericos): JK456LM
+Marca: Ford
+Modelo: Fiesta
+Ano (1950-2027): 2012
+Kilometraje: 90000
+Nombre del propietario: Pedro Ramirez
+Cedula del propietario (ej: V-12345678): V-11223344
+Telefono del propietario: 0414-0000000
+Guardar este vehiculo? (S/N): S
+Vehiculo registrado: JK456LM - Ford Fiesta (ID 3).
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- REGISTRAR VEHICULO (escriba CANCELAR para cancelar) ---
+Placa (6 o 7 caracteres alfanumericos): MN789PQ
+Marca: Honda
+Modelo: Civic
+Ano (1950-2027): 2018
+Kilometraje: 60000
+Nombre del propietario: Luisa Fernandez
+Cedula del propietario (ej: V-12345678): V-11223344
+Telefono del propietario: 0414-0000000
+Guardar este vehiculo? (S/N): S
+Vehiculo registrado: MN789PQ - Honda Civic (ID 4).
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- REGISTRAR VEHICULO (escriba CANCELAR para cancelar) ---
+Placa (6 o 7 caracteres alfanumericos): RT321UV
+Marca: Hyundai
+Modelo: Accent
+Ano (1950-2027): 2010
+Kilometraje: 150000
+Nombre del propietario: Carlos Mendoza
+Cedula del propietario (ej: V-12345678): V-11223344
+Telefono del propietario: 0414-0000000
+Guardar este vehiculo? (S/N): S
+Vehiculo registrado: RT321UV - Hyundai Accent (ID 5).
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- REGISTRAR VEHICULO (escriba CANCELAR para cancelar) ---
+Placa (6 o 7 caracteres alfanumericos): GH654IJ
+Marca: Kia
+Modelo: Rio
+Ano (1950-2027): 2016
+Kilometraje: 30000
+Nombre del propietario: Ana Torres
+Cedula del propietario (ej: V-12345678): V-11223344
+Telefono del propietario: 0414-0000000
+Guardar este vehiculo? (S/N): S
+Vehiculo registrado: GH654IJ - Kia Rio (ID 6).
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 4
+
+--- ELIMINAR VEHICULO ---
+ID del vehiculo: 3
+  Vehiculo    : JK456LM - Ford Fiesta 2012
+  Kilometraje : 90000 km
+  Propietario : Pedro Ramirez (V-11223344)
+  Telefono    : 0414-0000000
+Eliminar este vehiculo? (S/N): S
+Vehiculo JK456LM eliminado (borrado logico).
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 2
+
+Buscar por: 1. ID   2. Placa exacta   3. Propietario (parcial)
+Opcion: 1
+ID del vehiculo: 5
+
+Vehiculo encontrado:
+  Vehiculo    : RT321UV - Hyundai Accent 2010
+  Kilometraje : 150000 km
+  Propietario : Carlos Mendoza (V-11223344)
+  Telefono    : 0414-0000000
+[DEBUG] Registro ID 5 leido directamente en el byte 1168 (= 16 + 4 * 288), sin recorrer el archivo.
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 2
+
+Buscar por: 1. ID   2. Placa exacta   3. Propietario (parcial)
+Opcion: 1
+ID del vehiculo: 3
+ERROR: El vehiculo 'JK456LM' (ID 3) fue eliminado.
+[DEBUG] Registro ID 3 leido directamente en el byte 592 (= 16 + 2 * 288), sin recorrer el archivo.
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 5
+
++------+-----------+--------------------------+-------+----------+--------------------------+
+| ID   | Placa     | Vehiculo                 | Ano   | Km       | Propietario              |
++------+-----------+--------------------------+-------+----------+--------------------------+
+|    1 | AB123CD   | Toyota Corolla           |  2015 |    45000 | Maria Gonzalez           |
+|    2 | XY987ZW   | Chevrolet Aveo           |  2009 |   128300 | Maria Gonzalez           |
+|    4 | MN789PQ   | Honda Civic              |  2018 |    60000 | Luisa Fernandez          |
+|    5 | RT321UV   | Hyundai Accent           |  2010 |   150000 | Carlos Mendoza           |
+|    6 | GH654IJ   | Kia Rio                  |  2016 |    30000 | Ana Torres               |
++------+-----------+--------------------------+-------+----------+--------------------------+
+Total de vehiculos: 5
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 0
+Seguro que desea salir? (S/N): S
+Hasta pronto. Los datos quedaron guardados en la carpeta datos/.
