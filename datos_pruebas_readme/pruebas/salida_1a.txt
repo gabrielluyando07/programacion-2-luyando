@@ -1,0 +1,304 @@
+=== PRIMER ARRANQUE: registre los datos del taller ===
+Nombre del taller: Autoservicio El Lago
+RIF: J-30123456-7
+Direccion: Av. 5 de Julio, Maracaibo
+Telefono: 0261-7654321
+Taller registrado: Autoservicio El Lago
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 1
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- REGISTRAR VEHICULO (escriba CANCELAR para cancelar) ---
+Placa (6 o 7 caracteres alfanumericos): AB123CD
+Marca: Toyota
+Modelo: Corolla
+Ano (1950-2027): 2015
+Kilometraje: 45000
+Nombre del propietario: Maria Gonzalez
+Cedula del propietario (ej: V-12345678): V-12345678
+Telefono del propietario: 0414-1234567
+Guardar este vehiculo? (S/N): S
+Vehiculo registrado: AB123CD - Toyota Corolla (ID 1).
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- REGISTRAR VEHICULO (escriba CANCELAR para cancelar) ---
+Placa (6 o 7 caracteres alfanumericos): XY987ZW
+Marca: Chevrolet
+Modelo: Aveo
+Ano (1950-2027): 2009
+Kilometraje: 128300
+Nombre del propietario: Maria Gonzalez
+Cedula del propietario (ej: V-12345678): V-12345678
+Telefono del propietario: 0414-1234567
+Guardar este vehiculo? (S/N): S
+Vehiculo registrado: XY987ZW - Chevrolet Aveo (ID 2).
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- REGISTRAR VEHICULO (escriba CANCELAR para cancelar) ---
+Placa (6 o 7 caracteres alfanumericos): JK456LM
+Marca: Ford
+Modelo: Fiesta
+Ano (1950-2027): 2012
+Kilometraje: 90000
+Nombre del propietario: Pedro Ramirez
+Cedula del propietario (ej: V-12345678): V-9876543
+Telefono del propietario: 0412-5551234
+Guardar este vehiculo? (S/N): S
+Vehiculo registrado: JK456LM - Ford Fiesta (ID 3).
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 2
+
++--------------------------------------------+
+|            GESTION DE MECANICOS            |
++--------------------------------------------+
+|   1. Registrar mecanico                    |
+|   2. Buscar mecanico por ID                |
+|   3. Listar mecanicos                      |
+|   4. Dar de baja mecanico                  |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- REGISTRAR MECANICO (escriba CANCELAR para cancelar) ---
+Nombre completo: Jose Perez
+Cedula (ej: V-12345678): V-14111222
+Especialidades: 1=MOTOR  2=FRENOS  3=ELECTRICIDAD  4=SUSPENSION  5=GENERAL  
+Especialidad (1-5): 2
+Fecha de ingreso (AAAA-MM-DD): 2019-02-11
+Guardar este mecanico? (S/N): S
+Mecanico registrado: Jose Perez (FRENOS), ID 1.
+
++--------------------------------------------+
+|            GESTION DE MECANICOS            |
++--------------------------------------------+
+|   1. Registrar mecanico                    |
+|   2. Buscar mecanico por ID                |
+|   3. Listar mecanicos                      |
+|   4. Dar de baja mecanico                  |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- REGISTRAR MECANICO (escriba CANCELAR para cancelar) ---
+Nombre completo: Ana Villalobos
+Cedula (ej: V-12345678): V-16333444
+Especialidades: 1=MOTOR  2=FRENOS  3=ELECTRICIDAD  4=SUSPENSION  5=GENERAL  
+Especialidad (1-5): 1
+Fecha de ingreso (AAAA-MM-DD): 2020-06-01
+Guardar este mecanico? (S/N): S
+Mecanico registrado: Ana Villalobos (MOTOR), ID 2.
+
++--------------------------------------------+
+|            GESTION DE MECANICOS            |
++--------------------------------------------+
+|   1. Registrar mecanico                    |
+|   2. Buscar mecanico por ID                |
+|   3. Listar mecanicos                      |
+|   4. Dar de baja mecanico                  |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 3
+
++--------------------------------------------+
+|          INVENTARIO DE REPUESTOS           |
++--------------------------------------------+
+|   1. Registrar repuesto                    |
+|   2. Buscar repuesto                       |
+|   3. Registrar entrada de mercancia        |
+|   4. Listar repuestos                      |
+|   5. Cambiar precio                        |
+|   6. Eliminar repuesto                     |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- REGISTRAR REPUESTO (escriba CANCELAR para cancelar) ---
+Codigo: FRN-001
+Nombre: Pastillas delanteras
+Marca: Bosch
+Precio unitario: 25.00
+Stock inicial: 40
+Stock minimo: 5
+Guardar este repuesto? (S/N): S
+Repuesto registrado: FRN-001 - Pastillas delanteras (ID 1).
+
++--------------------------------------------+
+|          INVENTARIO DE REPUESTOS           |
++--------------------------------------------+
+|   1. Registrar repuesto                    |
+|   2. Buscar repuesto                       |
+|   3. Registrar entrada de mercancia        |
+|   4. Listar repuestos                      |
+|   5. Cambiar precio                        |
+|   6. Eliminar repuesto                     |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- REGISTRAR REPUESTO (escriba CANCELAR para cancelar) ---
+Codigo: FRN-014
+Nombre: Liquido de frenos DOT4
+Marca: Castrol
+Precio unitario: 12.50
+Stock inicial: 40
+Stock minimo: 5
+Guardar este repuesto? (S/N): S
+Repuesto registrado: FRN-014 - Liquido de frenos DOT4 (ID 2).
+
++--------------------------------------------+
+|          INVENTARIO DE REPUESTOS           |
++--------------------------------------------+
+|   1. Registrar repuesto                    |
+|   2. Buscar repuesto                       |
+|   3. Registrar entrada de mercancia        |
+|   4. Listar repuestos                      |
+|   5. Cambiar precio                        |
+|   6. Eliminar repuesto                     |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- REGISTRAR REPUESTO (escriba CANCELAR para cancelar) ---
+Codigo: MOT-100
+Nombre: Filtro de aceite
+Marca: Fram
+Precio unitario: 8.75
+Stock inicial: 40
+Stock minimo: 5
+Guardar este repuesto? (S/N): S
+Repuesto registrado: MOT-100 - Filtro de aceite (ID 3).
+
++--------------------------------------------+
+|          INVENTARIO DE REPUESTOS           |
++--------------------------------------------+
+|   1. Registrar repuesto                    |
+|   2. Buscar repuesto                       |
+|   3. Registrar entrada de mercancia        |
+|   4. Listar repuestos                      |
+|   5. Cambiar precio                        |
+|   6. Eliminar repuesto                     |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- REGISTRAR REPUESTO (escriba CANCELAR para cancelar) ---
+Codigo: MOT-101
+Nombre: Aceite 10W40 (litro)
+Marca: Mobil
+Precio unitario: 6.40
+Stock inicial: 60
+Stock minimo: 10
+Guardar este repuesto? (S/N): S
+Repuesto registrado: MOT-101 - Aceite 10W40 (litro) (ID 4).
+
++--------------------------------------------+
+|          INVENTARIO DE REPUESTOS           |
++--------------------------------------------+
+|   1. Registrar repuesto                    |
+|   2. Buscar repuesto                       |
+|   3. Registrar entrada de mercancia        |
+|   4. Listar repuestos                      |
+|   5. Cambiar precio                        |
+|   6. Eliminar repuesto                     |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 0
+Seguro que desea salir? (S/N): S
+Hasta pronto. Los datos quedaron guardados en la carpeta datos/.

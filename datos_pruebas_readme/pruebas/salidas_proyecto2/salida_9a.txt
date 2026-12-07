@@ -1,0 +1,539 @@
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 1
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- REGISTRAR VEHICULO (escriba CANCELAR para cancelar) ---
+Placa (6 o 7 caracteres alfanumericos): AB123CD
+Marca: Toyota
+Modelo: Yaris
+Ano (1950-2027): 2020
+Kilometraje: 1000
+Nombre del propietario: Otro Dueno
+Cedula del propietario (ej: V-12345678): V-1111111
+Telefono del propietario: 0414-1111111
+Guardar este vehiculo? (S/N): S
+ERROR: La placa 'AB123CD' ya esta registrada.
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 4
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- ABRIR ORDEN (escriba CANCELAR para cancelar) ---
+ID del vehiculo: 2
+Vehiculo: XY987ZW - Chevrolet Aveo (130000 km), propietario Maria Gonzalez
+ID del mecanico: 1
+Mecanico: Jose Perez (FRENOS)
+Kilometraje de ingreso: 131000
+Descripcion de la falla: Otra falla
+Abrir la orden? (S/N): S
+ERROR: El vehiculo 'XY987ZW' ya tiene la orden #8 ABIERTA.
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 4
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- ABRIR ORDEN (escriba CANCELAR para cancelar) ---
+ID del vehiculo: 3
+Vehiculo: JK456LM - Ford Fiesta (90000 km), propietario Pedro Ramirez
+ID del mecanico: 4
+Mecanico: Carlos Rojas (ELECTRICIDAD)
+Kilometraje de ingreso: 90000
+Descripcion de la falla: Cambio de correa
+Abrir la orden? (S/N): S
+Orden #11 abierta para el vehiculo JK456LM con el mecanico Carlos Rojas.
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 4
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- ABRIR ORDEN (escriba CANCELAR para cancelar) ---
+ID del vehiculo: 4
+Vehiculo: MN789PQ - Honda Civic (60000 km), propietario Luisa Fernandez
+ID del mecanico: 4
+Mecanico: Carlos Rojas (ELECTRICIDAD)
+Kilometraje de ingreso: 60000
+Descripcion de la falla: Ruido en la suspension
+Abrir la orden? (S/N): S
+ERROR: El mecanico 'Carlos Rojas' ya tiene 3 ordenes abiertas.
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 4
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- ABRIR ORDEN (escriba CANCELAR para cancelar) ---
+ID del vehiculo: 4
+Vehiculo: MN789PQ - Honda Civic (60000 km), propietario Luisa Fernandez
+ID del mecanico: 1
+Mecanico: Jose Perez (FRENOS)
+Kilometraje de ingreso: 100
+Descripcion de la falla: Kilometraje menor
+Abrir la orden? (S/N): S
+ERROR: El kilometraje 100 es menor al ultimo registrado del vehiculo 'MN789PQ' (60000 km).
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 4
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 2
+
+--- AGREGAR REPUESTO A UNA ORDEN ---
+ID de la orden: 11
+ID del repuesto: 12
+Repuesto: FRN-020 - Disco de freno (stock 4, precio 55)
+Cantidad: 10
+ERROR: Stock insuficiente de 'Disco de freno'. Disponible: 4, solicitado: 10.
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 4
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 2
+
+--- AGREGAR REPUESTO A UNA ORDEN ---
+ID de la orden: 1
+ID del repuesto: 1
+Repuesto: FRN-001 - Pastillas delanteras (stock 36, precio 25)
+Cantidad: 1
+ERROR: La orden #1 esta CERRADA y no admite esta operacion.
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 1
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 4
+
+--- ELIMINAR VEHICULO ---
+ID del vehiculo: 1
+  Vehiculo    : AB123CD - Toyota Corolla 2015
+  Kilometraje : 46500 km
+  Propietario : Maria Gonzalez (V-12345678)
+  Telefono    : 0414-1234567
+Eliminar este vehiculo? (S/N): S
+ERROR: El vehiculo 'AB123CD' tiene 2 ordenes registradas y no puede eliminarse.
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 3
+
++--------------------------------------------+
+|          INVENTARIO DE REPUESTOS           |
++--------------------------------------------+
+|   1. Registrar repuesto                    |
+|   2. Buscar repuesto                       |
+|   3. Registrar entrada de mercancia        |
+|   4. Listar repuestos                      |
+|   5. Cambiar precio                        |
+|   6. Eliminar repuesto                     |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 6
+
+--- ELIMINAR REPUESTO ---
+ID del repuesto: 1
+  Repuesto    : FRN-001 - Pastillas delanteras (Bosch)
+  Precio      : 25
+  Stock       : 36 (minimo 5)
+Eliminar este repuesto? (S/N): S
+ERROR: El repuesto 'Pastillas delanteras' aparece en el detalle de la orden #1 y no puede eliminarse.
+
++--------------------------------------------+
+|          INVENTARIO DE REPUESTOS           |
++--------------------------------------------+
+|   1. Registrar repuesto                    |
+|   2. Buscar repuesto                       |
+|   3. Registrar entrada de mercancia        |
+|   4. Listar repuestos                      |
+|   5. Cambiar precio                        |
+|   6. Eliminar repuesto                     |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 1
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 1
+
+--- REGISTRAR VEHICULO (escriba CANCELAR para cancelar) ---
+Placa (6 o 7 caracteres alfanumericos): QW123ER
+Marca: Kia
+Modelo: Picanto
+Ano (1950-2027): 2018
+Kilometraje: CANCELAR
+Registro cancelado. No se creo ningun vehiculo.
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 5
+
++------+-----------+--------------------------+-------+----------+--------------------------+
+| ID   | Placa     | Vehiculo                 | Ano   | Km       | Propietario              |
++------+-----------+--------------------------+-------+----------+--------------------------+
+|    1 | AB123CD   | Toyota Corolla           |  2015 |    46500 | Maria Gonzalez           |
+|    2 | XY987ZW   | Chevrolet Aveo           |  2009 |   130000 | Maria Gonzalez           |
+|    3 | JK456LM   | Ford Fiesta              |  2012 |    90000 | Pedro Ramirez            |
+|    4 | MN789PQ   | Honda Civic              |  2018 |    60000 | Luisa Fernandez          |
+|    5 | RT321UV   | Hyundai Accent           |  2010 |   150000 | Carlos Mendoza           |
+|    6 | GH654IJ   | Kia Rio                  |  2016 |    30000 | Ana Torres               |
+|    7 | CD147EF   | Mazda 3                  |  2020 |    75000 | Jose Silva               |
+|    8 | PL258QR   | Nissan Sentra            |  2014 |    12000 | Marta Diaz               |
++------+-----------+--------------------------+-------+----------+--------------------------+
+Total de vehiculos: 8
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 0
+Seguro que desea salir? (S/N): S
+Hasta pronto. Los datos quedaron guardados en la carpeta datos/.

@@ -1,0 +1,9 @@
+$ make clean ; make
+archivos compilados (.cpp -> .o) + enlace: 25
+
+$ (se modifica SOLO repuestos/Repuesto.cpp)  ; make
+g++  -c repuestos/Repuesto.cpp -o repuestos/Repuesto.o
+g++  -o taller_mecanico (todos los .o)
+
+$ make    (sin cambiar nada)
+make: 'taller_mecanico' is up to date.

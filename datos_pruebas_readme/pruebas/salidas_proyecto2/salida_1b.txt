@@ -1,0 +1,157 @@
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 1
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 5
+
++------+-----------+--------------------------+-------+----------+--------------------------+
+| ID   | Placa     | Vehiculo                 | Ano   | Km       | Propietario              |
++------+-----------+--------------------------+-------+----------+--------------------------+
+|    1 | AB123CD   | Toyota Corolla           |  2015 |    45000 | Maria Gonzalez           |
+|    2 | XY987ZW   | Chevrolet Aveo           |  2009 |   128300 | Maria Gonzalez           |
+|    3 | JK456LM   | Ford Fiesta              |  2012 |    90000 | Pedro Ramirez            |
++------+-----------+--------------------------+-------+----------+--------------------------+
+Total de vehiculos: 3
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 2
+
++--------------------------------------------+
+|            GESTION DE MECANICOS            |
++--------------------------------------------+
+|   1. Registrar mecanico                    |
+|   2. Buscar mecanico por ID                |
+|   3. Listar mecanicos                      |
+|   4. Dar de baja mecanico                  |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 3
+
++------+--------------------------+--------------+---------------+------------+----------+----------+
+| ID   | Nombre                   | Cedula       | Especialidad  | Ingreso    | Abiertas | Estado   |
++------+--------------------------+--------------+---------------+------------+----------+----------+
+|    1 | Jose Perez               | V-14111222   | FRENOS        | 2019-02-11 |        0 | Activo   |
+|    2 | Ana Villalobos           | V-16333444   | MOTOR         | 2020-06-01 |        0 | Activo   |
++------+--------------------------+--------------+---------------+------------+----------+----------+
+Total de mecanicos: 2
+
++--------------------------------------------+
+|            GESTION DE MECANICOS            |
++--------------------------------------------+
+|   1. Registrar mecanico                    |
+|   2. Buscar mecanico por ID                |
+|   3. Listar mecanicos                      |
+|   4. Dar de baja mecanico                  |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 3
+
++--------------------------------------------+
+|          INVENTARIO DE REPUESTOS           |
++--------------------------------------------+
+|   1. Registrar repuesto                    |
+|   2. Buscar repuesto                       |
+|   3. Registrar entrada de mercancia        |
+|   4. Listar repuestos                      |
+|   5. Cambiar precio                        |
+|   6. Eliminar repuesto                     |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 4
+
++------+------------+----------------------------+----------------+-----------+--------+-------+------------+
+| ID   | Codigo     | Nombre                     | Marca          | Precio    | Stock  | Min   | Alerta     |
++------+------------+----------------------------+----------------+-----------+--------+-------+------------+
+|    1 | FRN-001    | Pastillas delanteras       | Bosch          |     25.00 |     40 |     5 |            |
+|    2 | FRN-014    | Liquido de frenos DOT4     | Castrol        |     12.50 |     40 |     5 |            |
+|    3 | MOT-100    | Filtro de aceite           | Fram           |      8.75 |     40 |     5 |            |
+|    4 | MOT-101    | Aceite 10W40 (litro)       | Mobil          |      6.40 |     60 |    10 |            |
++------+------------+----------------------------+----------------+-----------+--------+-------+------------+
+Total de repuestos: 4
+
++--------------------------------------------+
+|          INVENTARIO DE REPUESTOS           |
++--------------------------------------------+
+|   1. Registrar repuesto                    |
+|   2. Buscar repuesto                       |
+|   3. Registrar entrada de mercancia        |
+|   4. Listar repuestos                      |
+|   5. Cambiar precio                        |
+|   6. Eliminar repuesto                     |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 0
+Seguro que desea salir? (S/N): S
+Hasta pronto. Los datos quedaron guardados en la carpeta datos/.

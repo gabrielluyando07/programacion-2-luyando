@@ -1,0 +1,13 @@
+--- 1. Intentar actualizar el ano del vehiculo ID 1 a 1900 ---
+Ano antes: 2015
+actualizar(...1900...) devolvio: ERR_ANIO_INVALIDO (ano rechazado: 1900)
+
+--- 2. Mostrar el vehiculo: conserva su ano anterior ---
+Ano despues (leido del archivo): 2015
+
+--- 2b. El setter por si solo (objeto en memoria) ---
+v.setAnio(1900) devolvio false; el ano sigue siendo 2015
+
+--- 3. Registrar un repuesto con precio 0 ---
+registrar(precio 0) devolvio: ERR_PRECIO_INVALIDO
+repuestos.bin antes: 2512 bytes; despues: 2512 bytes -> NO se escribio nada en disco

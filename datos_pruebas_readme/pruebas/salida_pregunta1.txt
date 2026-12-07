@@ -1,0 +1,7 @@
+$ make    (leerPorID declarado en el .hpp pero implementado en GestorArchivos.cpp)
+Mantenimiento.cpp:(.text+0x501): undefined reference to `Resultado GestorArchivos::leerPorID<Vehiculo>(char const*, int, Vehiculo&)'
+Mantenimiento.cpp:(.text+0x582): undefined reference to `Resultado GestorArchivos::leerPorID<Mecanico>(char const*, int, Mecanico&)'
+Mantenimiento.cpp:(.text+0x606): undefined reference to `Resultado GestorArchivos::leerPorID<Repuesto>(char const*, int, Repuesto&)'
+Mantenimiento.cpp:(.text+0x71f): undefined reference to `Resultado GestorArchivos::leerPorID<OrdenServicio>(char const*, int, OrdenServicio&)'
+Mantenimiento.cpp:(.text+0x784): undefined reference to `Resultado GestorArchivos::leerPorID<Vehiculo>(char const*, int, Vehiculo&)'
+Mantenimiento.cpp:(.text+0x8d5): undefined reference to `Resultado GestorArchivos::leerPorID<Mecanico>(char const*, int, Mecanico&)'

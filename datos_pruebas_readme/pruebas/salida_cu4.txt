@@ -1,0 +1,15 @@
+##### Caso de Uso 4: atributo std::string   (se agrego a Vehiculo:  std::string apodo; )
+./vehiculos/Vehiculo.hpp:71:32: error: static assertion failed: Vehiculo debe medir 288 bytes (igual que el struct del Proyecto 2)
+./vehiculos/Vehiculo.hpp:72:53: error: static assertion failed: Vehiculo debe poder escribirse byte a byte
+
+##### Pregunta 2a: funcion virtual   (se agrego a Vehiculo:  public: virtual void saludar() {} private: )
+./vehiculos/Vehiculo.hpp:71:32: error: static assertion failed: Vehiculo debe medir 288 bytes (igual que el struct del Proyecto 2)
+./vehiculos/Vehiculo.hpp:72:53: error: static assertion failed: Vehiculo debe poder escribirse byte a byte
+
+##### Pregunta 2b: destructor vacio   (se agrego a Vehiculo:  public: ~Vehiculo() {} private: )
+./vehiculos/Vehiculo.hpp:72:53: error: static assertion failed: Vehiculo debe poder escribirse byte a byte
+
+##### Pregunta 2c: constructor de copia propio   (se agrego a Vehiculo:  public: Vehiculo(const Vehiculo &otro) { id = otro.id; } private: )
+./vehiculos/Vehiculo.hpp:72:53: error: static assertion failed: Vehiculo debe poder escribirse byte a byte
+
+revertido: compila bien

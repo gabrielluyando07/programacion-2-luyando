@@ -1,0 +1,276 @@
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 1
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 5
+
++------+-----------+--------------------------+-------+----------+--------------------------+
+| ID   | Placa     | Vehiculo                 | Ano   | Km       | Propietario              |
++------+-----------+--------------------------+-------+----------+--------------------------+
+|    1 | AB123CD   | Toyota Corolla           |  2015 |    46500 | Maria Gonzalez           |
+|    2 | XY987ZW   | Chevrolet Aveo           |  2009 |   130000 | Maria Gonzalez           |
+|    3 | JK456LM   | Ford Fiesta              |  2012 |    90000 | Pedro Ramirez            |
+|    4 | MN789PQ   | Honda Civic              |  2018 |    60000 | Luisa Fernandez          |
+|    5 | RT321UV   | Hyundai Accent           |  2010 |   150000 | Carlos Mendoza           |
+|    6 | GH654IJ   | Kia Rio                  |  2016 |    30000 | Ana Torres               |
+|    7 | CD147EF   | Mazda 3                  |  2020 |    75000 | Jose Silva               |
+|    8 | PL258QR   | Nissan Sentra            |  2014 |    12000 | Marta Diaz               |
++------+-----------+--------------------------+-------+----------+--------------------------+
+Total de vehiculos: 8
+
++--------------------------------------------+
+|            GESTION DE VEHICULOS            |
++--------------------------------------------+
+|   1. Registrar vehiculo                    |
+|   2. Buscar vehiculo                       |
+|   3. Actualizar vehiculo                   |
+|   4. Eliminar vehiculo                     |
+|   5. Listar vehiculos                      |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 2
+
++--------------------------------------------+
+|            GESTION DE MECANICOS            |
++--------------------------------------------+
+|   1. Registrar mecanico                    |
+|   2. Buscar mecanico por ID                |
+|   3. Listar mecanicos                      |
+|   4. Dar de baja mecanico                  |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 3
+
++------+--------------------------+--------------+---------------+------------+----------+----------+
+| ID   | Nombre                   | Cedula       | Especialidad  | Ingreso    | Abiertas | Estado   |
++------+--------------------------+--------------+---------------+------------+----------+----------+
+|    1 | Jose Perez               | V-14111222   | FRENOS        | 2019-02-11 |        0 | Activo   |
+|    2 | Ana Villalobos           | V-16333444   | MOTOR         | 2020-06-01 |        1 | Activo   |
+|    3 | Luis Fuenmayor           | V-12555666   | SUSPENSION    | 2018-09-20 |        0 | BAJA     |
+|    4 | Carlos Rojas             | V-18777888   | ELECTRICIDAD  | 2021-01-15 |        2 | Activo   |
++------+--------------------------+--------------+---------------+------------+----------+----------+
+Total de mecanicos: 4
+
++--------------------------------------------+
+|            GESTION DE MECANICOS            |
++--------------------------------------------+
+|   1. Registrar mecanico                    |
+|   2. Buscar mecanico por ID                |
+|   3. Listar mecanicos                      |
+|   4. Dar de baja mecanico                  |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 3
+
++--------------------------------------------+
+|          INVENTARIO DE REPUESTOS           |
++--------------------------------------------+
+|   1. Registrar repuesto                    |
+|   2. Buscar repuesto                       |
+|   3. Registrar entrada de mercancia        |
+|   4. Listar repuestos                      |
+|   5. Cambiar precio                        |
+|   6. Eliminar repuesto                     |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 4
+
++------+------------+----------------------------+----------------+-----------+--------+-------+------------+
+| ID   | Codigo     | Nombre                     | Marca          | Precio    | Stock  | Min   | Alerta     |
++------+------------+----------------------------+----------------+-----------+--------+-------+------------+
+|    1 | FRN-001    | Pastillas delanteras       | Bosch          |     25.00 |     36 |     5 |            |
+|    2 | FRN-014    | Liquido de frenos DOT4     | Castrol        |     12.50 |     39 |     5 |            |
+|    3 | MOT-100    | Filtro de aceite           | Fram           |      8.75 |     36 |     5 |            |
+|    4 | MOT-101    | Aceite 10W40 (litro)       | Mobil          |      6.40 |     49 |    10 |            |
+|    5 | MOT-120    | Bujias (juego)             | NGK            |     18.00 |     29 |     5 |            |
+|    6 | ELE-010    | Bateria 12V                | Willard        |     85.00 |     15 |     3 |            |
+|    7 | ELE-025    | Alternador                 | Denso          |    120.00 |     10 |     2 |            |
+|    8 | SUS-200    | Amortiguador delantero     | Monroe         |     45.00 |     17 |     4 |            |
+|    9 | SUS-210    | Rotula de direccion        | TRW            |     22.30 |     20 |     4 |            |
+|   10 | GEN-300    | Correa de distribucion     | Gates          |     32.00 |     24 |     5 |            |
+|   11 | GEN-310    | Filtro de aire             | Fram           |      9.90 |     37 |     5 |            |
+|   12 | FRN-020    | Disco de freno             | Brembo         |     55.00 |      4 |     5 | BAJO STOCK |
++------+------------+----------------------------+----------------+-----------+--------+-------+------------+
+Total de repuestos: 12
+
++--------------------------------------------+
+|          INVENTARIO DE REPUESTOS           |
++--------------------------------------------+
+|   1. Registrar repuesto                    |
+|   2. Buscar repuesto                       |
+|   3. Registrar entrada de mercancia        |
+|   4. Listar repuestos                      |
+|   5. Cambiar precio                        |
+|   6. Eliminar repuesto                     |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 4
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 7
+
+Listar: 1. Todas   2. Por estado   3. Historial de un vehiculo
+Opcion: 1
+
++--------+----------+------------+----------------------------+--------------------------+------------+
+| Orden  | Estado   | Apertura   | Vehiculo                   | Mecanico                 | Total      |
++--------+----------+------------+----------------------------+--------------------------+------------+
+|     #1 | CERRADA  | 2026-11-18 | AB123CD - Toyota Corolla   | Jose Perez               |     136.85 |
+|     #2 | CERRADA  | 2026-11-18 | XY987ZW - Chevrolet Aveo   | Jose Perez               |      66.90 |
+|     #3 | CERRADA  | 2026-11-18 | JK456LM - Ford Fiesta      | Ana Villalobos           |     166.85 |
+|     #4 | CERRADA  | 2026-11-18 | MN789PQ - Honda Civic      | Luis Fuenmayor (BAJA)    |     204.60 |
+|     #5 | CERRADA  | 2026-11-18 | AB123CD - Toyota Corolla   | Ana Villalobos           |      23.75 |
+|     #6 | ANULADA  | 2026-11-18 | RT321UV - Hyundai Accent   | Carlos Rojas             |     253.00 |
+|     #7 | ANULADA  | 2026-11-18 | GH654IJ - Kia Rio          | Ana Villalobos           |      62.50 |
+|     #8 | ABIERTA  | 2026-11-18 | XY987ZW - Chevrolet Aveo   | Carlos Rojas             |     187.95 |
+|     #9 | ABIERTA  | 2026-11-18 | CD147EF - Mazda 3          | Carlos Rojas             |      67.30 |
+|    #10 | ABIERTA  | 2026-11-18 | PL258QR - Nissan Sentra    | Ana Villalobos           |       9.90 |
++--------+----------+------------+----------------------------+--------------------------+------------+
+Total de ordenes: 10
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 6
+
+--- DETALLE DE ORDEN ---
+ID de la orden: 3
+
++----------------------------------------------------------------------+
+|                         ORDEN DE SERVICIO #3                         |
++----------------------------------------------------------------------+
+| Estado    : CERRADA                                                  |
+| Apertura  : 2026-11-18                                               |
+| Cierre    : 2026-11-18                                               |
+| Vehiculo  : JK456LM - Ford Fiesta 2012 (90000 km)                    |
+| Dueno     : Pedro Ramirez                                            |
+| Mecanico  : Ana Villalobos (MOTOR)                                   |
+| Falla     : Falla de encendido                                       |
++----------------------------------------------------------------------+
++-----------+------------------------------+------+-----------+------------+
+| Codigo    | Repuesto                     | Cant | P.Unit    | Total      |
++-----------+------------------------------+------+-----------+------------+
+| MOT-120   | Bujias (juego)               |    1 |     18.00 |      18.00 |
+| MOT-100   | Filtro de aceite             |    1 |      8.75 |       8.75 |
+| MOT-101   | Aceite 10W40 (litro)         |    4 |      6.40 |      25.60 |
+| GEN-310   | Filtro de aire               |    1 |      9.90 |       9.90 |
+| SUS-210   | Rotula de direccion          |    2 |     22.30 |      44.60 |
++-----------+------------------------------+------+-----------+------------+
++----------------------------------------------------------------------+
+|                                       Repuestos:       106.85        |
+|                                    Mano de obra:        60.00        |
+|                                           TOTAL:       166.85        |
++----------------------------------------------------------------------+
+
++--------------------------------------------+
+|            ORDENES DE SERVICIO             |
++--------------------------------------------+
+|   1. Abrir orden                           |
+|   2. Agregar repuesto a orden              |
+|   3. Quitar repuesto de orden              |
+|   4. Cerrar orden                          |
+|   5. Anular orden                          |
+|   6. Ver detalle de orden                  |
+|   7. Listar ordenes                        |
+|   0. Volver al menu principal              |
++--------------------------------------------+
+Seleccione una opcion: 0
+
++--------------------------------------------+
+|        SISTEMA DE GESTION DE TALLER        |
+|        Taller: Autoservicio El Lago        |
++--------------------------------------------+
+|   1. Gestion de Vehiculos                  |
+|   2. Gestion de Mecanicos                  |
+|   3. Inventario de Repuestos               |
+|   4. Ordenes de Servicio                   |
+|   5. Reportes                              |
+|   6. Mantenimiento                         |
+|   0. Salir                                 |
++--------------------------------------------+
+Seleccione una opcion: 0
+Seguro que desea salir? (S/N): s
+Hasta pronto. Los datos quedaron guardados en la carpeta datos/.
